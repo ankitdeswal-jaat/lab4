@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 9</title>
+</head>
+
+<body>
+    <h2>Square a Number</h2>
+
+    <input type="number" id="numberInput" placeholder="Enter a number" />
+    <button onclick="enter()">Enter</button>
+
+    <div id="output"></div>
+
+    <script src="app.js"></script>
+    <script>
+        function enter() {
+            let input = document.getElementById("numberInput").value;
+
+            if (input === "") {
+                document.getElementById("output").textContent = "⚠ Please enter a number!";
+                return;
+            }
+
+            input = Number(input);
+
+            let myfunction = square(input);
+            let result = myfunction(input);
+
+            document.getElementById("output").textContent = `The square of ${input} is ${result}`;
+        }
+    </script>
+</body>
+
+</html>
